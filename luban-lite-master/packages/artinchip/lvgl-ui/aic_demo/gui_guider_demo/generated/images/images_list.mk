@@ -1,0 +1,1 @@
+GEN_CSRCS += _bg_hor_RGB565A8_800x480.c

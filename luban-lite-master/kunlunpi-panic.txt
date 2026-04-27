@@ -1,0 +1,35 @@
+CPU Exception: NO.5
+x1: 40045d82    x2: 401bcce0    x3: 401a9738    x4: deadbeef
+x5: 80007800    x6: 00000000    x7: 00000000    x8: 401b25ec
+x9: 00000000    x10: 80006088   x11: 401bcd24   x12: 00000004
+x13: 00000000   x14: 401bcd90   x15: 0000ffff   x16: 7ffffffe
+x17: 00000000   x18: 401bd000   x19: 80006088   x20: ffffffff
+x21: ffff0000   x22: 00000001   x23: ffff0235   x24: 00000004
+x25: 401bcd24   x26: deadbeef   x27: deadbeef   x28: 000001e0
+x29: 000001b8   x30: 00000001   x31: 00000000
+mcause : 0x30000005
+mtval  : 0x0000002c
+mepc   : 0x40045d8a
+mstatus: 0x80007800
+
+__stext:0x40000000 __etext:0x400c40c0,stack:
+stack_addr:0x401b2680 stack_addr_end:0x401bcd90
+0xdeadbeef 0xdeadbeef 0xdeadbeef 0x00000000 
+0xdeadbeef 0xdeadbeef 0xdeadbeef 0xffff0235 
+0x00000001 0xffff0000 0xffffffff 0x401bcd90 
+0x401bd000 0x401e541c 0x401e5344 0x40048fd6 
+0xdeadbeef 0xdeadbeef 0xdeadbeef 0xdeadbeef 
+0x401bd000 0x401e541c 0x401e5344 0x4007205e 
+0xdeadbeef 0xdeadbeef 0xdeadbeef 0xdeadbeef 
+0xdeadbeef 0xdeadbeef 0xdeadbeef 0xdeadbeef 
+0xdeadbeef 0xdeadbeef 0xdeadbeef 0xdeadbeef 
+0xdeadbeef 0xdeadbeef 0xdeadbeef 0x4004cf8c 
+0xdeadbeef 0xdeadbeef 0xdeadbeef 0x40047c16 
+
+
+[backtrace_call_stack:123]__stext:0x40000000 __etext:0x400c40c0
+0x40045d8a
+0x40048fd6
+0x4007205e
+0x4004cf8c
+0x40047c16
